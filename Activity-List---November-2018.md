@@ -1,4 +1,3 @@
-## Activity List
 > ### **2018.11.20**
 
 #### 1. Project 선정

@@ -61,5 +61,5 @@ http://13.125.43.69/wordpress/
 * 번역 준비   
   * zulip community 등록
     * zulip developer community server에 가입하여 #translation stream에 구독하고 인사를 나눔   
-  * transifex 등록
+  * [transifex](https://www.transifex.com/zulip/zulip/dashboard/) 등록
     * 이후 번역 작업을 위한 팀등록을 위해 transifex에 가입하여 zulip 번역팀 join request을 진행함 

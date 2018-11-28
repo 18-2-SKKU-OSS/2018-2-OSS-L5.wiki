@@ -42,6 +42,8 @@ http://13.125.43.69/wordpress/
 
 * 변경 Project: zulip
 
+![4921959](https://user-images.githubusercontent.com/37107066/49131997-bd47ca80-f31d-11e8-9d53-840fb5998f82.png)
+
 * 변경 이유
   * 기존 egjs가 다양한 하위 프로젝트로 구성된만큼 복잡함
   * JavaScript 보다는 python이 더 익숙함

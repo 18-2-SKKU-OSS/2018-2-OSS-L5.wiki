@@ -66,7 +66,7 @@
 
  팀원들끼리 상의한 결과 Backend를 접하는 개발자들은 어느 정도의 영어 실력을 갖추고 있을 것이라 생각했기에 사용자들이 접하게 되는 Frontend에 우선 순위를 두기로 하였습니다. 그 중에서도 mobile.json은 번역작업이 거의 마무리 되고 있어 mobile.json을 먼저 작업하기로 결정하였습니다. 최종적으로 저희가 결정한 번역 작업 우선순위는 다음과 같습니다.
 
-                                        mobile.json > translations.json > django.po
+                              mobile.json > translations.json > django.po
 
 #### 3. 파트 분배
 

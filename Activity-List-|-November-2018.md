@@ -4,7 +4,7 @@
 * [2018.11.28][date3]
 * [2018.11.29][date4]
 
-[date1]: https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-November-2018/2018.11.20
+[date1]: https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-November-2018/##2018.11.20
 [date2]: https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-November-2018
 [date3]: https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-November-2018
 [date4]: https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-November-2018

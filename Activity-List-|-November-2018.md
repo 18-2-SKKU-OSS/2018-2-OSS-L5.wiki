@@ -99,7 +99,9 @@
 
 개발자 팀에게 우리 팀의 번역 진행 상황을 보고에 대한 필요 여부와 필요 할 경우 그 방식에 대해 질문하였는데 진행 상황을 보고하지 않아도 된다는 답변이 왔습니다.
 
-## 2018.11.29
+***
+
+## 2018.11.30
 
 #### 1. Translation Style Guide 작성 형식
 
@@ -109,7 +111,7 @@
 
 개발자 팀에서도 저희 팀에서 먼저 진행한 바와 같이 기존의 것을 참조하여 선호하는 문서의 형식을 따라하면 된다는 답변이 왔기에 Translation Style Guide의 내용을 다음과 같은 내용으로 구성하기로 하였습니다.
 
-                         1. Rule   2. Terms   3. Phrases   4. Others
+                         1. Rule   2. Terms   3. Phrases   4. Other
 
 또한 문서의 형식은 기존 Style Guide 중 가장 많은 내용이 기록되어진 문서 중 하나인 German translation style guide를 따르기로 하였습니다.
 

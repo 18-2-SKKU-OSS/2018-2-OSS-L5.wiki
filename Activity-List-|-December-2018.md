@@ -20,9 +20,11 @@ Zulip의 번역 활동은 Commit을 통한 번역이 아니기 때문에(Transif
   팀 프로젝트를 Fork한 뒤 korean.md(Style Guide)를 함께 작성하기로 하였다. master에서 모두 같이 작업을 하기에는 commit의 충돌 문제 등이 발생하여 각자 branch를 생성하여 개인 작업을 진행하고 이후에 merge를 통해 병합하기로 결정하였다.
 
 팀원별 branch 명:
+
 `이지훈 - l2zz`
 `최은정 - eunjeung`
 `김영덕 - measo3`
+
 `노연정 - NohYeonJeong`
 `최진호 - jinho`
 - Issue tab을 활용한 review 

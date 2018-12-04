@@ -24,7 +24,6 @@ Zulip의 번역 활동은 Commit을 통한 번역이 아니기 때문에(Transif
 `이지훈 - l2zz`
 `최은정 - eunjeung`
 `김영덕 - measo3`
-
 `노연정 - NohYeonJeong`
 `최진호 - jinho`
 - Issue tab을 활용한 review 

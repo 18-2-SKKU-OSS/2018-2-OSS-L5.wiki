@@ -88,7 +88,7 @@ Rule을 관리하는 이지훈의 `l2zz`branch에 올라와있는 Rule 중 6번 
 ![image](https://user-images.githubusercontent.com/37107066/49646040-4b7c2900-fa61-11e8-9d5f-4a0fc7895162.png)
 - 관련 issue 등록
 ![image](https://user-images.githubusercontent.com/37107066/49646107-7d8d8b00-fa61-11e8-974a-3909940df4cc.png)
-*resolve 키워드 사용시 issue close 가능*
+*`resolve` 키워드 사용시 issue close 가능*
 ![image](https://user-images.githubusercontent.com/37107066/49646155-9d24b380-fa61-11e8-8ad9-6103b3ce5f19.png)
 - Pull request 생성<br>
 ![image](https://user-images.githubusercontent.com/37107066/49646202-c0e7f980-fa61-11e8-97d3-c69568fb9b86.png)

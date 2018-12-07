@@ -1,6 +1,6 @@
 ## Table of Contents
 - [2018.12.04](#20181204)
-
+- [2018.12.07](#20181207)
 ***
 
 ## 2018.12.04
@@ -36,3 +36,59 @@ Transifex내 review기능이 존재한다고 나와있었으나 그 기능이 �
 > Rule 관리는 이지훈이 담당, [issue #11](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/11)을 통해 수시로 추가
 
 Style Guide의 Rule항목은 전체적인 번역과정에서 큰 흐름을 제시하는 중요한 항목이기에 우선적으로 결정 되어야 하나 현 프로젝트가 단기간 동안 진행되기 때문에 번역 과정과 병렬적으로 진행하기로 결정하였다. 명확한 Rule이 부재하기 때문에 조금이라도 불확실한 항목에 대해서는 issue tab의 활용이 필수일 것으로 예상된다.
+
+## 2018.12.04
+### 이후 프로젝트 계획 수립
+>1. 번역 작업 종료 12/7
+>2. 리뷰 작업 12/7 ~ 12/8 (22시)
+>3. Issue 마무리 12/8 (22시)
+>4. 개발진 문의 12/8 
+>5. 개인별 스타일 가이드 작성 ~ 12/9 (22시)
+>6. 스타일 가이드 병합 ~ 12/10 
+>7. Pull request 12/10
+>8. 개인 별 wiki 작성 12/10 (22시)
+
+#### 1. 번역 마감
+>12/7 20:00 번역 마감<br>
+><**번역 진척도**><br>
+>django.po 163/638<br>
+>~~mobile.json~~ 139/139<br>
+>~~translation.json~~ 597/597<br>
+
+남은 기간을 고려하였을 때 django.po 파일까지 모두 번역하고 번역한 모든 문장에 대해서 리뷰를 갖기에는 시간이 모자라다고 판단되었고 회의를 통해 지금까지의 번역활동을 정리하고 리뷰를 확실히 함으로써 스타일 가이드를 작성하고 스타일 가이드에 맞추어 통일된 번역자료를 만드는데 더 의미를 두기로 하고 12월 7일 번역 활동을 마감하였다.
+
+#### 2. 리뷰 작업
+> translation.json / mobile.json
+
+번역이 모두 마무리된 translation.json과 mobile.json에 대하여 리뷰 작업을 진행하고 그 최종안을 개발진에게 알리기로 하였다. 리뷰 작업은 모든 인원이 두 파일의 모든 문장들을 살피며 스타일 가이드에 어긋난 문장들을 수정하며 진행하기로 하였다. 리뷰 작업 시점에서 스타일 가이드가 모두 완성은 되지 않았으나 팀원들의 번역 기록을 참고하기로 하였다.
+
+#### 3. Issue 마무리
+> 12/8 22:00 Issue 최종 close
+
+번역 과정에서 어려운 점들을 Issue 탭을 활용하여 질문을 하고 토론하기로 하였지만 팀원들의 작업시간이 모두 다르기에 깊이 있는 토론이 불가하여 남겨 두었던 Issue들을 최종적으로 모아 12/8 22시에 해결 하기로 계획함.
+
+#### 4. 스타일 가이드 작성
+> (1) Fork해온 개인 repository에서 docs/translating/korean.md 작성<br>
+> (2) 18-2-SKKU-OSS/2018-2-OSS-L5에 있는 개인 branch로 pull request<br>
+> (3) master로 병합<br>
+> (4) Zulip/Zulip으로 pull request<br>
+
+(1) Fork해온 개인 repository에서 `docs/translating/korean.md` 작성
+
+Rule을 관리하는 이지훈의 `l2zz`branch에 올라와있는 Rule 중 6번 template을 참조하여 작성
+
+(2) 18-2-SKKU-OSS/2018-2-OSS-L5에 있는 개인 branch로 pull request
+
+*Pull request 과정*
+- Pull requests tab click<br>
+![image](https://user-images.githubusercontent.com/37107066/49645749-68fcc300-fa60-11e8-8af8-b0dc91b5e735.png)
+- new pull request<br>
+![image](https://user-images.githubusercontent.com/37107066/49645818-90539000-fa60-11e8-80fd-946a46d226e2.png)
+- 개인 branch 선택
+![image](https://user-images.githubusercontent.com/37107066/49646040-4b7c2900-fa61-11e8-9d5f-4a0fc7895162.png)
+- 관련 issue 등록
+![image](https://user-images.githubusercontent.com/37107066/49646107-7d8d8b00-fa61-11e8-974a-3909940df4cc.png)
+*resolve 키워드 사용시 issue close 가능*
+![image](https://user-images.githubusercontent.com/37107066/49646155-9d24b380-fa61-11e8-8ad9-6103b3ce5f19.png)
+- Pull request 생성<br>
+![image](https://user-images.githubusercontent.com/37107066/49646202-c0e7f980-fa61-11e8-97d3-c69568fb9b86.png)

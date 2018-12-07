@@ -16,5 +16,3 @@
 
 최진호(Jinho.Choi) 2013314073 ddjddd@naver.com
 
-### Link
-http://13.125.43.69/wordpress/

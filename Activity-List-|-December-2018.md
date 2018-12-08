@@ -103,5 +103,5 @@ Rule을 관리하는 이지훈의 `l2zz`branch에 올라와있는 Rule 중 6번 
 #### 2. 번역의 적용
 > translation.json / mobile.json
 
-translation.json과 mobile.json에 대한 번역과 리뷰를 완료하였고 개발진에 이에 대한 적용 요청을 하였다.
+translation.json과 mobile.json에 대한 번역과 리뷰를 완료하였고 개발진에 이에 대한 적용 요청을 하였다.<br>
 ![image](https://user-images.githubusercontent.com/37107066/49688153-1cdd7b80-fb51-11e8-8e86-9ad947a52716.png)

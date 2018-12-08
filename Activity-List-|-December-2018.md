@@ -1,6 +1,7 @@
 ## Table of Contents
 - [2018.12.04](#20181204)
 - [2018.12.07](#20181207)
+- [2018.12.08](#20181208)
 ***
 
 ## 2018.12.04
@@ -92,3 +93,15 @@ Rule을 관리하는 이지훈의 `l2zz`branch에 올라와있는 Rule 중 6번 
 ![image](https://user-images.githubusercontent.com/37107066/49646155-9d24b380-fa61-11e8-8ad9-6103b3ce5f19.png)
 - Pull request 생성<br>
 ![image](https://user-images.githubusercontent.com/37107066/49646202-c0e7f980-fa61-11e8-97d3-c69568fb9b86.png)
+
+## 2018.12.08
+#### 1. Issue 마무리
+> 해결된 Issue: 58
+
+프로젝트를 진행하며 그 과정에서의 어려움이나 서로의 팁들을 공유 하였고 번역 활동 중에는 토론의 장으로써 활용하여 총 58개의 Issue를 open하고 close하였다.
+
+#### 2. 번역의 적용
+> translation.json / mobile.json
+
+translation.json과 mobile.json에 대한 번역과 리뷰를 완료하였고 개발진에 이에 대한 적용 요청을 하였다.
+![image](https://user-images.githubusercontent.com/37107066/49688153-1cdd7b80-fb51-11e8-8e86-9ad947a52716.png)

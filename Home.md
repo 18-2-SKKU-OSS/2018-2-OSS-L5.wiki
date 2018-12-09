@@ -1,12 +1,12 @@
 # Welcome to the 2018-2-OSS-L5 wiki!
 
 ## Team Info
-### Team Leader
+#### Team Leader
 
 이지훈(L2zz) 2016310633 ulla4571@gmail.com
 
 
-### Team Members
+#### Team Members
 
 최은정(eunjeung) 2014311071 rislove418@gmail.com
 
@@ -16,3 +16,14 @@
 
 최진호(Jinho.Choi) 2013314073 ddjddd@naver.com
 
+## About Project
+### 📖 Translate and Make Translation Style Guide for Zulip! 
+#### Translation
+
+![image](https://user-images.githubusercontent.com/37107066/49695022-e860d280-fbd7-11e8-9678-dbbc1466b011.png)
+
+![nov](https://user-images.githubusercontent.com/37107066/49695066-66bd7480-fbd8-11e8-8a35-f6a0e17f0e75.png)
+![dec](https://user-images.githubusercontent.com/37107066/49695065-66bd7480-fbd8-11e8-9cdd-10c3fdc8d7bd.png)
+
+#### Translation Style Guide
+[*Translation Style Guide for Korean*](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/blob/master/docs/translating/korean.md)

@@ -7,7 +7,8 @@
 
 프로젝트 선정에서 초기 선정했던 project인 egjs는 팀원들읭 JavaScript 숙련도 문제로 깊이 있게 이해하는 것이 불가능하다고 생각 되었고 이에 따라 Python 프로젝트를 찾아 보게 되었다. 프로젝트는 [openhub](https://www.openhub.net/) 와 [github](https://github.com/search?l=Python&q=python&type=Repositories)을 통해 검색하였다.
 
-        sol) 프로젝트 사용 언어 결정: JavaScript -> Python | 검색 방안: openhub, github
+        sol) 프로젝트 사용 언어 결정: JavaScript -> Python 
+             검색 방안: openhub, github
 
 ### Insufficient time
 > Related Issue: 
@@ -16,7 +17,8 @@
 
 프로젝트 참여기간의 한정되어있었기에 프로젝트 선정에서 egjs를 유지하지 못하기도 하였다. egjs는 그 프로젝트의 규모가 크고 다양한 세부 프로젝트로 구성되어 이를 파악하는데 문제가 있을 것이라 생각되었다. 또한 기간의 한정은 체험이나 기여할 수 있는 시간의 제한을 의미 하기때문에 보다 우리가 쉽게 사용할 수 있는 프로젝트를 탐색해야할 이유가 되었다. 이후 프로젝트를 선정한 이후에도 초기 계획이였던 번역과 코드 리뷰 중 시간의 문제로 코드 리뷰를 포기하게 되었다.
 
-        sol) 제한된 시간: 분석, 체험을 쉽게 할 수 있는 프로젝트 선정 | 프로젝트의 축소: 번역, 코드 리뷰 -> only 번역 
+        sol) 제한된 시간: 분석, 체험을 쉽게 할 수 있는 프로젝트 선정 
+             프로젝트의 축소: 번역, 코드 리뷰 -> only 번역 
 
 ## Translation
 ### NO Translation Style Guide for Korean

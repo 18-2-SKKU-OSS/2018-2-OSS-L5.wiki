@@ -95,7 +95,7 @@
 
         sol) 비체계적인 절차: 번역 관련 문서 참조, 팀원 들과의 토론
 
-### How to use transifex
+### How to use [transifex](https://www.transifex.com/zulip/zulip/dashboard/)
 > Related Issue: 
 > [#18](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/18)
 

@@ -17,7 +17,7 @@
 최진호(Jinho.Choi) 2013314073 ddjddd@naver.com
 
 ## About Project
-### 📖 Translate and Make Translation Style Guide for Zulip! 
+### 📖 Translate and Make Translation Style Guide for [Zulip](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/About-Zulip)! 
 #### Translation
 
 ![image](https://user-images.githubusercontent.com/37107066/49695022-e860d280-fbd7-11e8-9678-dbbc1466b011.png)

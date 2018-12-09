@@ -72,10 +72,12 @@
 > [#18](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/18)
 
 ### Where is sentence?
-> Related Activity: 
+> Related Activity:
+> [18.11.30](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-November-2018#20181130)
 
 ### Plan goes the wrong way
 > Related Activity: 
+> [18.12.07](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-December-2018#20181207)
 
 ## Others
 ### Git
@@ -89,8 +91,8 @@
 > [#26](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/26)
  
 #### Pull request & Merge
-> Related Activity:
-
+> Related Activity
+> [18.12.07](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-December-2018#20181207)
 
 ### Markdown
 #### Image

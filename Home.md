@@ -29,5 +29,7 @@
 ![nov](https://user-images.githubusercontent.com/37107066/49695066-66bd7480-fbd8-11e8-8a35-f6a0e17f0e75.png)
 ![dec](https://user-images.githubusercontent.com/37107066/49695065-66bd7480-fbd8-11e8-9cdd-10c3fdc8d7bd.png)
 
+![image](https://user-images.githubusercontent.com/37107066/49717841-b1ec8b80-fc9b-11e8-8a7f-6a5986733dc8.png)
+
 #### Translation Style Guide
 [*Translation Style Guide for Korean*](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/blob/master/docs/translating/korean.md)

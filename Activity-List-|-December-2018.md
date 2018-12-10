@@ -120,3 +120,6 @@ translation.json과 mobile.json에 대한 번역과 리뷰를 완료하였고 �
 
 ![image](https://user-images.githubusercontent.com/37107066/49717214-a0a27f80-fc99-11e8-93d0-70071a3b0c0f.png)
 ![image](https://user-images.githubusercontent.com/37107066/49717186-87013800-fc99-11e8-87a5-cef2ec753281.png)
+
+![image](https://user-images.githubusercontent.com/37107066/49717852-bc0e8a00-fc9b-11e8-9058-00039568c65e.png)
+![image](https://user-images.githubusercontent.com/37107066/49717841-b1ec8b80-fc9b-11e8-8a7f-6a5986733dc8.png)

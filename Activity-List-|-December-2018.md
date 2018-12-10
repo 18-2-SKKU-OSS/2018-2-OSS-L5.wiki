@@ -2,6 +2,7 @@
 - [2018.12.04](#20181204)
 - [2018.12.07](#20181207)
 - [2018.12.08](#20181208)
+- [2018.12.10](#20181210)
 ***
 
 ## 2018.12.04
@@ -105,3 +106,17 @@ Rule을 관리하는 이지훈의 `l2zz`branch에 올라와있는 Rule 중 6번 
 
 translation.json과 mobile.json에 대한 번역과 리뷰를 완료하였고 개발진에 이에 대한 적용 요청을 하였다.<br>
 ![image](https://user-images.githubusercontent.com/37107066/49688153-1cdd7b80-fb51-11e8-8e86-9ad947a52716.png)
+
+## 2018.12.10
+#### 1. 번역 적용 승인
+> 12/10 15:00 번역 적용됨
+
+![deploy](https://user-images.githubusercontent.com/37107066/49716823-4654ef00-fc98-11e8-9c5b-b340b62694ee.PNG)
+
+**적용 예시**
+
+![image](https://user-images.githubusercontent.com/37107066/49716954-b1062a80-fc98-11e8-806a-cd8452cc3b5d.png)<br>
+![image](https://user-images.githubusercontent.com/37107066/49716991-d4c97080-fc98-11e8-864e-eb1f2842d3d9.png)
+
+![image](https://user-images.githubusercontent.com/37107066/49717214-a0a27f80-fc99-11e8-93d0-70071a3b0c0f.png)
+![image](https://user-images.githubusercontent.com/37107066/49717186-87013800-fc99-11e8-87a5-cef2ec753281.png)

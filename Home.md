@@ -4,7 +4,7 @@
 #### Team Leader
 
 이지훈(L2zz) 2016310633 ulla4571@gmail.com
-<br>`Manage Wiki` `Translation` `Review`  `Make style guide`
+<br>`Translation` `Review`  `Make style guide` `Manage Wiki` `Integration`
 
 #### Team Members
 

@@ -5,7 +5,7 @@
 ### Lack of skill to understand any languages
 > Related Activity: [2018.11.27](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-November-2018#20181127)
 
-프로젝트 선정에서 초기 선정했던 project인 egjs는 팀원들읭 JavaScript 숙련도 문제로 깊이 있게 이해하는 것이 불가능하다고 생각 되었고 이에 따라 Python 프로젝트를 찾아 보게 되었다. 프로젝트는 [openhub](https://www.openhub.net/) 와 [github](https://github.com/search?l=Python&q=python&type=Repositories)을 통해 검색하였다.
+프로젝트 선정에서 초기 선정했던 project인 egjs는 팀원들의 JavaScript 숙련도 문제로 깊이 있게 이해하는 것이 불가능하다고 생각 되었고 이에 따라 Python 프로젝트를 찾아 보게 되었다. 프로젝트는 [openhub](https://www.openhub.net/) 와 [github](https://github.com/search?l=Python&q=python&type=Repositories)을 통해 검색하였다.
 
         sol) 프로젝트 사용 언어 결정: JavaScript -> Python 
              검색 방안: openhub, github

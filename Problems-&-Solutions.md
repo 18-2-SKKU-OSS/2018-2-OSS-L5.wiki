@@ -31,7 +31,10 @@
 > [#20](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/20), 
 > [#23](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/23), 
 > [#25](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/25), 
-> [#29](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/29)
+> [#29](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/29)<br>
+> Related Activity:
+> [2018.11.29](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-November-2018#20181129)
+> [2018.11.30](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/wiki/Activity-List-%7C-November-2018#20181130)
 
 ![image](https://user-images.githubusercontent.com/37107066/49696840-801fea00-fbf3-11e8-98ad-a0b9c0d56577.png)
 

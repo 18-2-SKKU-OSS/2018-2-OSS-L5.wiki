@@ -89,7 +89,7 @@
 > [#2](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/2), 
 > [#4](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/4),
 > [#7](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/7), 
-> [#22](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/19), 
+> [#22](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/22), 
 > [#30](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/30), 
 > [#38](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/38), 
 > [#55](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L5/issues/55)

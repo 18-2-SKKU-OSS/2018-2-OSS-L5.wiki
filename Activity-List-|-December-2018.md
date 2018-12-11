@@ -115,7 +115,7 @@ translation.json과 mobile.json에 대한 번역과 리뷰를 완료하였고 �
 
 **적용 예시**
 
-![image](https://user-images.githubusercontent.com/37107066/49716954-b1062a80-fc98-11e8-806a-cd8452cc3b5d.png)<br>
+![image](https://user-images.githubusercontent.com/37107066/49782890-479b2000-fd5b-11e8-83f5-ee25454175df.png)<br>
 ![image](https://user-images.githubusercontent.com/37107066/49716991-d4c97080-fc98-11e8-864e-eb1f2842d3d9.png)
 
 ![image](https://user-images.githubusercontent.com/37107066/49717214-a0a27f80-fc99-11e8-93d0-70071a3b0c0f.png)
